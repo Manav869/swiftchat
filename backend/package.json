@@ -30,7 +30,6 @@
     "peer": "^1.0.2",
     "peerjs": "^1.5.4",
     "socket.io": "^4.8.1",
-    "swiftchat": "file:.."
   },
   "devDependencies": {
     "nodemon": "^3.1.9"
